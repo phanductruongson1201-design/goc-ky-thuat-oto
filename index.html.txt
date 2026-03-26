@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Góc K? Thu?t Ô Tô</title>
+    
+    <style>
+        /* Thi?t l?p co b?n cho toàn trang */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9; /* Màu n?n xám nh?t */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Ph?n d?u trang (Header) */
+        header {
+            background-color: #1e272e; /* Màu xám den không gian */
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 5px solid #ff3f34; /* Ðu?ng vi?n d? phía du?i */
+        }
+
+        /* Khung ch?a n?i dung chính */
+        .container {
+            width: 80%;
+            max-width: 800px;
+            margin: 30px auto; /* Can gi?a màn hình */
+            background: white;
+            padding: 25px;
+            border-radius: 10px; /* Bo tròn góc */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Ð? bóng nh? */
+        }
+
+        /* Ð?nh d?ng tiêu d? */
+        h1 { margin: 0; font-size: 2.5em; }
+        h2 { color: #ff3f34; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+
+        /* Ð?nh d?ng danh sách */
+        ul { line-height: 1.8; }
+
+        /* Ð?nh d?ng nút b?m */
+        .btn {
+            display: inline-block;
+            padding: 10px 25px;
+            background-color: #ff3f34;
+            color: white;
+            text-decoration: none; /* B? g?ch chân c?a th? link */
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s; /* Hi?u ?ng chuy?n d?ng mu?t mà */
+            margin-top: 15px;
+        }
+
+        /* Hi?u ?ng khi di chu?t vào nút */
+        .btn:hover {
+            background-color: #ff5e57;
+            transform: translateY(-2px); /* N?y nh? lên */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Góc K? Thu?t Ô Tô</h1>
+        <p>Khám phá công ngh? d?ng co và t? d?ng hóa xe hoi</p>
+    </header>
+
+    <div class="container">
+        <h2>Gi?i thi?u</h2>
+        <p>Chào m?ng b?n d?n v?i trang web d?u tiên c?a mình! Ðây là noi mình s? t?ng h?p và chia s? nh?ng góc nhìn chuyên sâu v? k? thu?t ô tô, t? c?u t?o d?ng co d?t trong truy?n th?ng d?n s? bùng n? c?a h? truy?n d?ng di?n (EV).</p>
+        
+        <h2>Các ch? d? n?i b?t</h2>
+        <ul>
+            <li>H? th?ng phanh tái sinh trên xe di?n ho?t d?ng nhu th? nào?</li>
+            <li>Phân tích thu?t toán t? lái và c?m bi?n LiDAR.</li>
+            <li>T?i uu hóa hi?u su?t khí d?ng h?c trong thi?t k? xe.</li>
+        </ul>
+
+        <a href="#" class="btn">Xem t?t c? bài vi?t</a>
+    </div>
+
+</body>
+</html>
